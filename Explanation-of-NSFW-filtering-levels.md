@@ -1,0 +1,23 @@
+Consider all links on this page to be NSFW
+Proced at your own risk
+
+# SFW
+
+# Slightly Ecchi
+https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74433872
+
+https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74432597
+
+https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74422286
+
+# Very ecchi
+https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74437375
+
+https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74157184
+
+https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74316141
+
+# NSFW
+https://www.pixiv.net/member_illust.php?mode=medium&illust_id=71136913
+https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74237459
+https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74437845
