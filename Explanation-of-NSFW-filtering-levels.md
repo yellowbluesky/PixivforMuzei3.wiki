@@ -15,7 +15,7 @@ https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74432597
 
 https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74422286
 
-# Very ecchi
+# Fairly ecchi
 https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74437375
 
 https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74157184
