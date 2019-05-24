@@ -1,5 +1,6 @@
 Consider all links on this page to be NSFW
-Proced at your own risk
+
+Proceed at your own risk
 
 # SFW
 https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74177959
