@@ -50,7 +50,7 @@ Default option: false
 ## Save pictures into external storage
 This setting has lead to much complexity and many headaches behind the scenes
 
-If the setting is toggled to true:
+When the setting is toggled to true:
 * If you are running Android 9 / P / Pie / API 28 or lower, then artworks will be saved to "/storage/emulated/0/Pictures/PixivForMuzei3"
 * If you are running Android 10 / Q / API 29 or newer, then you also get a choice on which storage device to save artworks to; interal storage or removable SD card. File storage paths are othersise the same as the above case.
 
@@ -71,3 +71,28 @@ Default option: false
 
 # App settings
 ## Night mode preference
+Possible options:
+* Follow System Dark mode
+* Light Mode Selected
+* Dark Mode Selected
+* Auto Battery Dark Mode
+
+Default behaviour: Follow system dark mode
+
+## Mobile data saver
+When toggled true, this setting prevents new artworks from being downloaded when on mobile data.
+A duplication of an option already present in Muzei, but that option seems to be too tucked away and hidden from user view.
+
+Befault option: false
+
+## Enable network filter bypass
+When toggled true, enables a bypass to evade network filters. Useful on some networks in some regions of the world.
+I personally (the developer) am unable to test the efficacy of this setting, so no advice is provided if this setting works or if it's appropriate to enable
+
+Default option: false
+
+## Use pixiv.cat reverse proxy for image downloads
+When toggled true, may speed up image downloads for users in some regions of the world.
+I personally (the developer) am unable to test the efficacy of this setting, so no advice is provided if this setting works or if it's appropriate to enable
+
+Default option: false
