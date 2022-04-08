@@ -1,3 +1,5 @@
 Welcome to the PixivforMuzei3 wiki!
 
-Assorted bits of information will be added here
+Navigate to the exact screen you want clarification for:
+
+[Main page](Main Page)
