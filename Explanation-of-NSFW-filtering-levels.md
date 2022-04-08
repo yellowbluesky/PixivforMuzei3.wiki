@@ -14,11 +14,7 @@ https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74124564
 # Slightly Ecchi
 Bikini, mild lingerie
 
-https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74433872
-
-https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74432597
-
-https://www.pixiv.net/member_illust.php?mode=medium&illust_id=74422286
+https://www.pixiv.net/en/artworks/94252578
 
 # Fairly ecchi
 Upskirts
