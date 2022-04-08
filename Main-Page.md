@@ -39,6 +39,8 @@ If the currently selected update mode is a mode that requires logging in, then t
 * Fairly ecchi
 * R18
 
+Examples of each level for authenticated update modes can be found [here](https://github.com/yellowbluesky/PixivforMuzei3/wiki/Explanation-of-NSFW-filtering-levels)
+
 Any combination of images are allowed, if you are a horndog you are free to filter for only "R18" and "Fairly ecchi" artworks.
 If all options are deselected, then the default of only "SFW" filtering is selected. This applies to both ranking and authenticated update modes.
 
