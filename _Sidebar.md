@@ -5,3 +5,5 @@
 [[ Advanced Settings | Advanced Settings ]]
 
 [[ Delete Artwork Page | Delete Artwork Page ]]
+
+[[ Commands | Commands]]
